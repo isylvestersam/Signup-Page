@@ -1,0 +1,18 @@
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+*.log
+
+# Tailwind cache
+.tailwind/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
