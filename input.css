@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .selected {
+        @apply border border-purple-800 bg-[#f8f9fe]
+    }
+    .active {
+        @apply text-[#052955] bg-[#bee2fa]
+    }
+    .inactive {
+        @apply text-white border border-white bg-transparent
+    }
+}

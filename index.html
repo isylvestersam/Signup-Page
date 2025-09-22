@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<body class="relative  bg-[#edf4fe] overflow-y-auto lg:bg-white">
+    <!-- Top Image Mobile-->
+    <div class="absolute w-full top-0 -z-50 md:top-[-10rem] lg:hidden">
+            <img src="images/bg-sidebar-mobile.svg" alt="" class="w-full ">
+    </div>
+    
+    <div class="container min-h-screen overflow-x-hidden overflow-y-hidden  relative flex flex-col items-center px-6 mx-auto md:px-10 lg:flex-row lg:py-4  lg:mx-0 lg:px-4 lg:h-screen lg:overflow-y-hidden">
+        
+        <div class="flex lg:flex-col lg:w-[30%] lg:h-full lg:relative  lg:overflow-y-auto bg-[url('images/bg-sidebar-desktop.svg')] bg-cover bg-center rounded-lg">
+            <!-- Numbers on The Top Mobile // Desktop Sidebar Numbers -->
+
+            <div class="lg:relative lg:w-full ">
+                
+            
+                <div class="z-50 flex gap-5 mt-12 lg:flex-col lg:absolute lg:ml-12 lg:mt-16 lg:top-1">
+                    <div class="flex text-white gap-3">
+                        <!-- Number 1 Div -->
+                        <div class="indicator flex justify-center items-center text-[#052955] bg-[#bee2fa] rounded-full w-11 h-11 font-bold text-lg">1</div>
+                        <div class="hidden lg:block">
+                            <p class="text-sm text-[#9fa0a6]">STEP 1</p>
+                            <p class="font-medium">YOUR INFO</p>
+                        </div>
+                    </div>
+
+                    <!-- Number 2 div -->
+                    <div class="flex text-white gap-3 lg:my-4">
+                        <div class="indicator flex justify-center items-center text-white border border-white rounded-full w-11 h-11 font-bold text-lg">2</div>
+                        <div class="hidden lg:block">
+                            <p class="text-sm text-[#9fa0a6]">STEP 2</p>
+                            <p class="font-medium">SELECT PLAN</p>
+                        </div>
+                    </div>
+
+                    <!-- Number 3 div -->
+                    <div class="flex text-white gap-3 lg:mb-4">
+                        <div class="indicator flex justify-center items-center text-white border border-white rounded-full w-11 h-11 font-bold text-lg">3</div>
+                        <div class="hidden lg:block">
+                            <p class="text-sm text-[#9fa0a6]">STEP 3</p>
+                            <p class="font-medium">ADD-ONS</p>
+                        </div>
+                    </div>
+
+                    <!-- Number 4 div -->
+                    <div class="flex text-white gap-3">
+                        <div class="indicator flex justify-center items-center text-white border border-white rounded-full w-11 h-11 font-bold text-lg">4</div>
+                        <div class="hidden lg:block">
+                            <p class="text-sm text-[#9fa0a6]">STEP 4</p>
+                            <p class="font-medium">SUMMARY</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:w-[70%] min-h-screen overflow-y-auto lg:overflow-hidden lg:flex flex-col lg:overflow-y-auto lg:h-screen">
+
+            <!-- Form One Div -->
+            <div class="step z-50 w-[86%] px-7 mt-12 pt-10 pb-5 shadow-lg -translate-x-1/2 bg-[#ffffff] rounded-xl md:px-9 absolute top-[5.5rem] lg:left-auto lg:translate-x-0 lg:static lg:mx-auto lg:shadow-none ">
+                <div class="mb-7">
+                    <h3 class="text-3xl font-bold text-[#052955] mb-3 lg:text-4xl">Personal Info</h3>
+                    <p class="text-[#9fa0a6] text-lg">Please provide your name, email address, and phone number.</p>
+                </div>
+
+                <div class="">
+                    <div>
+                        <form>
+                            <!-- Username -->
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[#052955]">Name</h3>
+                                <p id="" class="error text-[#ff0000] text-xs font-medium hidden">This Field is required</p>
+                            </div>
+                            <label class="block mb-5 ]">
+                                <input id="username" type="text" placeholder="e.g Stephen King" class="textInput block mt-1 py-[0.65rem] pl-5 w-full rounded-md border border-gray-300 font-medium text-[#052955] outline-[#052955]">
+                            </label> 
+                            <!-- Email Address -->
+
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[#052955]">Email Address</h3>
+                                <p id="" class="error text-[#ff0000] text-xs font-medium hidden">This Field is required</p>
+                            </div>
+                            <label class="block mt-1 mb-5 text-[#052955]">
+                                <input id="email" type="email" placeholder="e.g stephenking@lorem.com" class="textInput block mt-1 py-[0.65rem] pl-5 w-full rounded-md border border-gray-300 font-medium text-[#052955] outline-[#052955]">
+                            </label>
+
+                            <!-- Phone Number -->
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-[#052955]">Phone Number</h3>
+                                <p id="" class="error text-[#ff0000] text-xs font-medium hidden">This Field is required</p>
+                            </div>
+                            <label class="block mt-1 mb-5 text-[#052955]">
+                                <input id="phone" maxlength="13" type="tel" placeholder="e.g +1 234 567 890" class="textInput block mt-1 py-[0.65rem] pl-5 w-full rounded-md border border-gray-300 font-medium text-[#052955] outline-[#052955]">
+                            </label>
+                        </form>
+                    </div>
+
+                    
+                </div>
+            </div>
+
+            <!-- Form Two Div -->
+            <div class="step z-50 absolute top-[5.5rem] w-[86%] right-[-100rem] px-7 mt-12 pt-8 pb-8 mb-[7rem] bg-[#ffffff] rounded-xl  md:w-full lg:w-4/5 md:px-9 shadow-lg lg:shadow-none lg:mx-auto">
+                <!-- lg:left-auto lg:translate-x-0 lg:static lg:mx-auto -->
+
+
+                <div class="mb-5 lg:mb-10">
+                    <h3 class="text-3xl font-bold text-[#052955] mb-3">Select your plan</h3>
+                    <p class="text-[#9fa0a6] ">You have the option of monthly or yearly billing.</p>
+                </div>
+
+                <div class="">
+                    <div>
+                        <form >
+                            <div class="flex flex-col lg:flex-row justify-between">
+                                <!-- ARCADE -->
+                                <label class="selected label flex gap-4 items-center px-4 border border-gray-200 py-4 rounded-lg mb-3  lg:flex-col lg:w-full lg:space-y-7 lg:items-start lg:pl-5">
+                                    <input id="arcade" type="radio" class="hidden selectedPlan" name="pricing">
+                                    <!-- Remember to add mb of 1.5rem to the div below -->
+                                    <div class="icon">
+                                        <img src="images/icon-arcade.svg" alt="arcade">
+                                    </div>
+
+                                    <div class="">
+                                        <h3 class="font-medium text-[#052955] lg:text-xl">Arcade</h3>
+                                        <p class="price text-[#9fa0a6] text-sm lg:text-base">$9/mo</p>
+                                        <p class="freeText text-[#052955] my-1 text-sm lg:text-base hidden">2 months free</p>
+                                    </div>
+                                </label>
+
+                                <!-- ADVANCED -->
+                                <label class="label flex gap-4 items-center px-4 border border-gray-200 py-4 rounded-lg mb-3 lg:flex-col lg:w-full lg:mx-4 lg:space-y-7 lg:items-start lg:pl-5">
+                                    <input id="advanced" type="radio" class="hidden selectedPlan" name="pricing">
+                                    <div class="icon">
+                                        <img src="images/icon-advanced.svg" alt="advanced">
+                                    </div>
+                                    <div class="">
+                                        <h3 class="font-medium text-[#052955] text-lg lg:text-xl">Advanced</h3>
+                                        <p class="price text-[#9fa0a6] text-sm lg:text-base">$12/mo</p>
+                                        <p class="freeText text-[#052955] my-1 text-sm lg:text-base hidden">2 months free</p>
+                                    </div>
+                                </label>
+
+                                <!-- Pro -->
+                                <label class="label flex gap-4 items-center px-4 border border-gray-200 py-4 rounded-lg mb-3 lg:flex-col lg:w-full lg:space-y-7 lg:items-start lg:pl-5">
+                                    <input id="pro" type="radio" class="hidden selectedPlan" name="pricing">
+                                    <div class="icon">
+                                        <img src="images/icon-pro.svg" alt="pro">
+                                    </div>
+                                    <div class="">
+                                        <h3 class="font-medium text-[#052955] text-lg lg:text-xl">Pro</h3>
+                                        <p class="price text-[#9fa0a6] text-sm lg:text-base">$15/mo</p>
+                                        <p class="freeText text-[#052955] my-1 text-sm lg:text-base hidden">2 months free</p>
+                                    </div>
+                                </label>
+                            </div>
+
+
+                            <!-- Toggle Section -->
+                            <div class="flex mt-7 py-4 px-3 bg-[rgb(248,249,254)] justify-center rounded-lg">
+                                <p>Monthly</p>
+
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                <label class="relative inline-flex items-center cursor-pointer mx-6">
+                                    <input id="planToggle" type="checkbox" class="sr-only peer">
+                                    <div class="w-11 h-6 bg-[#052955] rounded-full peer peer-checked:bg-[#052955]
+                                    after:content-[''] after:absolute after:top-[4px] after:left-[4px] 
+                                    after:bg-white after:rounded-full 
+                                    after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-full">
+                                    </div>
+                                </label>
+
+                                <p>Yearly</p>
+                            </div>
+                        </form>
+                    </div>
+
+                    
+                </div>
+            </div>
+
+            <!-- Form Three Div -->
+            <div class="step z-50 absolute top-[5.5rem] w-[86%] right-[-100rem] px-7 mt-12 pt-9 pb-5 mb-24 bg-[#ffffff] rounded-xl md:w-full lg:w-4/5 md:px-9 shadow-lg lg:mx-auto lg:shadow-none">
+                <div class="mb-5 lg:mb-9">
+                    <h3 class="text-3xl font-bold text-[#052955] mb-3">Pick add-ons</h3>
+                    <p class="text-[#9fa0a6] ">Add-ons help enhance your gaming experience.</p>
+                </div>
+
+                <div class="">
+                    <div>
+                        <form>
+                        <!-- Online Service -->
+                        <label class="flex justify-between items-center border border-gray-300  py-3 px-5 rounded-lg mb-5 lg:py-5">
+                        <div class="flex items-center">
+                            <input type="checkbox" 
+                                class="addOn w-5 h-5 accent-[#5045e5] border border-gray-400 rounded-lg shrink-0">
+                            
+                            <div class="mx-4">
+                                <h3 class=" text-[#052955] font-medium ">Online Service</h3>
+                                <p class="text-[#9fa0a6] text-sm">Access to multiplayer games</p>
+                            </div>
+                        </div>
+
+                        <h2 class="addonPrice text-[#5045e5] font-medium ">+1$/mo</h2>
+                        </label>
+
+                        <!-- Larger Storage -->
+                        <label class="flex justify-between items-center border border-gray-300 py-3 px-5 rounded-lg mb-5 lg:py-5">
+                        <div class="flex items-center ">
+                            <input type="checkbox" 
+                                class="addOn w-5 h-5 accent-[#5045e5] border border-gray-400 rounded-lg shrink-0">
+                            
+                            <div class="mx-4">
+                                <h3 class=" text-[#052955] font-medium ">Larger Storage</h3>
+                                <p class="text-[#9fa0a6] text-sm">Extra 1TB of cloud save</p>
+                            </div>
+                        </div>
+
+                        <h2 class="addonPrice text-[#5045e5] font-medium ">+2$/mo</h2>
+                        </label>
+
+                        <!-- Customizable Profile -->
+                        <label class="flex justify-between items-center border border-gray-300 py-3 px-5 rounded-lg mb-5 lg:py-5">
+                        <div class="flex items-center ">
+                            <input type="checkbox" 
+                                class="addOn w-5 h-5 accent-[#5045e5] border border-gray-400 rounded-full shrink-0">
+                            
+                            <div class="mx-4">
+                                <h3 class=" text-[#052955] font-medium ">Customizable Profile</h3>
+                                <p class="text-[#9fa0a6] text-sm">Custom theme on your profile</p>
+                            </div>
+                        </div>
+
+                        <h2 class="addonPrice text-[#5045e5] font-medium ">+2$/mo</h2>
+                        </label>
+                        </form>
+                    </div>
+
+                    
+                </div>
+            </div>
+
+            <!-- Confirmation Div -->
+            <div class="step z-50 absolute top-[5.5rem] w-[86 right-[-100rem] px-7 mt-12 pt-9 pb-10 mb-24 bg-[#ffffff] rounded-xl md:w-full lg:w-4/5 md:px-9 shadow-lg lg:shadow-none">
+                <div class="mb-5 lg:mb-9">
+                    <h3 class="text-3xl font-bold text-[#052955] mb-3 lg:text-4xl">Finishing up</h3>
+                    <p class="text-[#9fa0a6] lg:text-lg">Double-check everything looks OK before confirming</p>
+                </div>
+
+                <!-- Purple Div -->
+                <div class="bg-[#ecf3fe] rounded-lg pt-7 pb-7 px-5 lg:px-8 ">
+                    <div class="flex justify-between items-center">
+                        <div class="flex flex-col  items-start">
+                            <h3 class="planText text-[#052955] font-medium lg:text-lg">Arcade (Monthly)</h3>
+                            <button class="change underline text-[#9fa0a6] text-sm lg:text-base lg:hover:text-[#5045e5] lg:hover:scale-105">Change</button>
+                        </div>
+                        <h3 class="billingText text-[#052955] font-bold lg:text-lg">$9/mo</h3>
+                    </div>
+
+                    <!-- Divider Line -->
+                    <div class="divider w-full h-px bg-[#e5e7eb] my-4 lg:my-5 hidden"></div>
+                    
+                    <div class="items mb-3 justify-between lg:mb-4 hidden">
+                        <p class=" text-[#9fa0a6] text-sm lg:text-base ">Online service</p>
+                        <p  class="itemPrice text-[#052955] text-sm lg:text-base">+$1/mo</p>
+                    </div>
+
+                    <div class="items mb-3 justify-between lg:mb-4 hidden">
+                        <p class="text-[#9fa0a6] text-sm lg:text-base ">Larger storage</p>
+                        <p  class="itemPrice text-[#052955] text-sm lg:text-base">+$2/mo</p>
+                    </div>
+
+                    <div class="items justify-between lg:mb-4 hidden">
+                        <p class="text-[#9fa0a6] text-sm  lg:text-base">Customizable Profile</p>
+                        <p  class="itemPrice text-[#052955] text-sm lg:text-base">+$2/mo</p>
+                    </div>
+                </div>
+
+                <!-- Total -->
+                <div class="flex justify-between mt-7 px-5  lg:px-9">
+                        <p class="text-[#9fa0a6] text-sm lg:text-base">Total (per month)</p>
+                        <p  class="totalText text-[#5045e5] font-bold lg:text-2xl">+$9/mo</p>
+                    </div>
+
+            </div>
+
+
+            <!-- Thank You DIV -->
+            <div class="step z-50 absolute top-[5.5rem] w-[86%] right-[-100rem] flex flex-col py-32 px-7 mt-12 mb-24 bg-[#ffffff] text-center items-center gap-4 rounded-xl  md:w-4/5 md:px-9 lg:justify-center   lg:my-auto lg:justify-self-center shadow-lg lg:shadow-none">
+                <img src="images/icon-thank-you.svg" alt="Thank you svg" class="w-16">
+                <h3 class="text-[#052955] text-lg lg:text-4xl lg:font-bold">Thank you!</h3>
+                <p class="text-[#9fa0a6] w-11/12 lg:text-lg">Thanks for confirming your subscription! we hope you have fun using our platform. If you ever need support, please feel free to email us at support@loremgaming.com</p>
+            </div>
+
+            <!-- Mobile Footer-->
+            <div class="hidden mobileFooter z-50 flex items-center justify-between px-6 h-20 w-full fixed bottom-[0rem] bg-white right-[0%] left-[0%] lg:bg-transparent lg:static lg:mx-auto lg:w-[70%] lg:px-0 lg:mt-auto lg:mb-6 shadow-lg lg:shadow-none">
+                <button id="goBack" class="text-[#9fa0a6] lg:text-lg hover:scale-105 hover:underline text-transparent">Go Back</button>
+                <button id="next" class=" bg-[rgb(1,40,88)] hover:bg-[rgb(6,69,147)] justify-self-end py-3 px-6 rounded-md text-white  ">Next Step</button>
+                <button class="confirmbtn hidden bg-[#453dfb] justify-self-end py-2 px-5 rounded-md text-white lg:py-3 lg:px-6 hover:bg-[#736ddb]">Confirm</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
