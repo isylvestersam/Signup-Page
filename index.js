@@ -74,6 +74,7 @@ texttInputs.forEach((input, i) => {
         })
         if (allValid) {
             mobileFooter.classList.remove('hidden')
+            mobileFooter.classList.add('flex')
             texttInputs.forEach((inp, k) => {
                 data[inp.id] = inp.value.trim()
             })
